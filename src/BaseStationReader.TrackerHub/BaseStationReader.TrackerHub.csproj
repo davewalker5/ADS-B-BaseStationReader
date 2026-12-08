@@ -2,8 +2,8 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <TargetFramework>net9.0</TargetFramework>
-    <ReleaseVersion>2.39.0.0</ReleaseVersion>
-    <FileVersion>2.39.0.0</FileVersion>
+    <ReleaseVersion>2.40.0.0</ReleaseVersion>
+    <FileVersion>2.40.0.0</FileVersion>
     <ProductVersion>2.38.0</ProductVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <WarningsAsErrors>CS4014</WarningsAsErrors>
@@ -21,7 +21,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.2.0" />
-    <PackageReference Include="Microsoft.AspNetCore.SignalR.Protocols.MessagePack" Version="9.0.21" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR.Protocols.MessagePack" Version="9.0.17" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.9">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
